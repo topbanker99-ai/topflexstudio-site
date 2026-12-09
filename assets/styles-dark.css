@@ -698,3 +698,45 @@ a.cchip:hover{border-color:color-mix(in srgb,var(--a1) 50%,transparent);transfor
 .home-live .mq-cta{background:linear-gradient(135deg,var(--a1),var(--a2))}
 @media(max-width:860px){.home-live .live-sub{font-size:15px;margin:-14px auto 22px}}
 @media(max-width:860px){.carousel.slidex .slide .cap,.carousel.wide.slidex .slide .cap{font-size:17px;padding:14px 16px}.carousel.slidex .slide .lab{font-size:11.5px;padding:5px 10px;top:10px;left:10px}}
+
+
+/* ─── AI 강의제작 페이지 (ai-lecture.html, v=31) ─── */
+.hero-btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.hero-center .hero-btns{margin-top:4px}
+.aivsec{padding:30px 0 60px}
+.aiv-sub{text-align:center;color:var(--muted);font-size:16.5px;max-width:640px;margin:-22px auto 34px;line-height:1.65}
+.aiv-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.aiv-card{background:var(--panel);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 22px 50px rgba(0,0,0,.35)}
+.aiv-frame{position:relative;aspect-ratio:16/9;background:#000}
+.aiv-frame video{position:absolute;inset:0;width:100%;height:100%;display:block;background:#000}
+.aiv-meta{padding:18px 22px 22px}
+.aiv-tag{display:inline-flex;align-items:center;font-size:12.5px;font-weight:700;letter-spacing:1px;color:color-mix(in srgb,var(--a1) 70%,#fff);background:color-mix(in srgb,var(--a1) 14%,transparent);border:1px solid color-mix(in srgb,var(--a1) 32%,transparent);padding:5px 12px;border-radius:999px;margin-bottom:12px}
+.aiv-title{font-size:19px;font-weight:800;letter-spacing:-.4px;line-height:1.35;margin-bottom:8px}
+.aiv-desc{color:var(--muted);font-size:15px;line-height:1.6;margin:0 0 12px}
+.aiv-info{display:flex;flex-wrap:wrap;gap:6px}
+.aiv-info span{font-size:12.5px;font-weight:700;color:#cbd5e1;background:rgba(255,255,255,.05);border:1px solid var(--line);padding:4px 10px;border-radius:999px}
+.aiv-grid.three{grid-template-columns:repeat(3,1fr);gap:20px}
+.aip-for{color:var(--muted);font-size:14.5px;margin:-12px 0 16px}
+.aip-table{margin-top:30px;background:var(--panel);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.aip-h{padding:16px 24px;font-weight:800;font-size:17px;border-bottom:1px solid var(--line);color:color-mix(in srgb,var(--a1) 70%,#fff)}
+.aip-row{display:grid;grid-template-columns:170px 1fr auto;gap:18px;align-items:center;padding:15px 24px;border-bottom:1px solid var(--line)}
+.aip-row:last-child{border-bottom:0}
+.aip-row .k{font-weight:700;font-size:15.5px}
+.aip-row .k em{font-style:normal;font-size:11.5px;font-weight:800;color:#fff;background:var(--a1);padding:2px 7px;border-radius:6px;margin-left:5px;vertical-align:1px}
+.aip-row .d{color:var(--muted);font-size:14.5px;line-height:1.55}
+.aip-row .v{font-weight:800;font-size:15.5px;text-align:right;white-space:nowrap}
+.aip-dl{text-align:center;margin-top:24px}
+.svc-grid.three{grid-template-columns:repeat(3,1fr);gap:20px}
+.svc.aigen{box-shadow:inset 0 0 0 1px rgba(20,184,166,.26),0 0 60px rgba(20,184,166,.08)}
+.svc.aigen .svc-pill{color:#7ff0e0;background:rgba(20,184,166,.14);border:1px solid rgba(20,184,166,.32)}
+.svc.aigen h3 .g{background:linear-gradient(120deg,#14b8a6,#5eead4);-webkit-background-clip:text;background-clip:text;color:transparent}
+.svc.aigen .svc-btn{background:linear-gradient(120deg,#0d9488,#2dd4bf)}
+@media(max-width:1000px){.aiv-grid.three{grid-template-columns:1fr 1fr}.svc-grid.three{grid-template-columns:1fr}}
+@media(max-width:860px){
+  .aiv-grid.three{grid-template-columns:1fr}
+  .aip-row{grid-template-columns:1fr;gap:5px;padding:14px 18px}.aip-row .v{text-align:left;white-space:normal;color:color-mix(in srgb,var(--a1) 70%,#fff)}
+  .aiv-grid{grid-template-columns:1fr;gap:18px}
+  .aiv-sub{font-size:15px;margin:-14px auto 24px}
+  .aiv-title{font-size:17px}
+  .nav-in>a:last-child{grid-column:1/-1}
+}
