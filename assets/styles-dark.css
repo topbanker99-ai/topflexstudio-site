@@ -740,3 +740,60 @@ a.cchip:hover{border-color:color-mix(in srgb,var(--a1) 50%,transparent);transfor
   .aiv-title{font-size:17px}
   .nav-in>a:last-child{grid-column:1/-1}
 }
+
+/* ===== AI 강의제작 · PC/모바일 최적화 (v32) ===== */
+@media(min-width:1001px){
+  .aipage .howsec .eyb.left,.aipage .howsec .sech.left{text-align:center}
+  .aipage .timeline{max-width:none;display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+  .aipage .tstep{flex-direction:column;align-items:center;text-align:center;gap:14px;padding:26px 14px 22px;background:var(--panel);border:1px solid var(--line);border-radius:16px}
+  .aipage .tstep:not(:last-child)::before{left:auto;right:-13px;top:50%;bottom:auto;width:9px;height:9px;background:none;border-top:2px solid color-mix(in srgb,var(--a1) 60%,transparent);border-right:2px solid color-mix(in srgb,var(--a1) 60%,transparent);transform:translateY(-50%) rotate(45deg);z-index:2}
+  .aipage .tstep .tt{padding-top:0;font-size:16.5px}
+  .aipage .tstep .tp{font-size:13px;line-height:1.5;border-radius:12px;padding:7px 11px}
+  .aipage .aiv-card{transition:transform .2s,border-color .2s}
+  .aipage .aiv-card:hover{transform:translateY(-4px);border-color:color-mix(in srgb,var(--a1) 45%,transparent)}
+  .aipage .aiv-card{display:flex;flex-direction:column}
+  .aipage .aiv-meta{flex:1;display:flex;flex-direction:column;align-items:flex-start}
+  .aipage .aiv-info{margin-top:auto}
+  .aipage .price-grid{align-items:stretch}
+  .aipage .pcard{display:flex;flex-direction:column}
+  .aipage .pcard .pbtn{margin-top:auto}
+  .aipage .pcard ul{margin-bottom:24px}
+}
+@media(max-width:860px){
+  .aipage .hero{padding-top:22px;padding-bottom:28px}
+  .aipage .hero-center h1{margin-bottom:12px}
+  .aipage .hero-center p{font-size:14.5px;line-height:1.55;margin-bottom:16px}
+  .aipage .hero-btns{display:grid;grid-template-columns:1.05fr 1.25fr 1fr;gap:7px;margin-top:0}
+  .aipage .hero-btns a{display:flex;align-items:center;justify-content:center;padding:11px 4px;font-size:14px;text-align:center;white-space:nowrap;min-width:0}
+  .aipage .aivsec{padding:26px 0 34px}
+  .aipage .equip,.aipage .howsec,.aipage .pricesec{padding:34px 0}
+  .aipage .sech{margin-bottom:26px;font-size:26px}
+  .aipage .aiv-meta{padding:14px 16px 16px}
+  .aipage .aiv-desc{font-size:14px;margin-bottom:10px}
+  .aipage .scards{grid-template-columns:1fr 1fr;gap:10px}
+  .aipage .scard{padding:16px 14px}
+  .aipage .scard .sci{width:40px;height:40px;margin-bottom:10px}
+  .aipage .scard .sci .e3d{height:38px}
+  .aipage .scard .sct{font-size:15.5px;margin-bottom:5px}
+  .aipage .scard .scd{font-size:13.5px;line-height:1.5}
+  .aipage .tstep{gap:14px;padding-bottom:18px}
+  .aipage .tstep .tt{font-size:16px;margin-bottom:6px}
+  .aipage .tstep .tp{font-size:13px;border-radius:12px;line-height:1.45}
+  .aipage .price-grid{gap:16px}
+  .aipage .pcard{padding:22px 20px}
+  .aipage .pcard .pprice{font-size:28px;margin:6px 0 14px}
+  .aipage .aip-for{margin:-6px 0 10px;font-size:14px}
+  .aipage .pcard li{padding:6px 0;font-size:14.5px;border-bottom:0}
+  .aipage .pcard .pbtn{margin-top:14px;padding:11px;font-size:15.5px}
+  .aipage .aip-table{margin-top:20px}
+  .aipage .aip-h{padding:14px 16px;font-size:15.5px;line-height:1.4}
+  .aipage .aip-row{grid-template-columns:1fr auto;gap:3px 12px;padding:12px 16px}
+  .aipage .aip-row .k{grid-column:1;grid-row:1}
+  .aipage .aip-row .v{grid-column:2;grid-row:1;text-align:right;white-space:nowrap;font-size:14.5px}
+  .aipage .aip-row .d{grid-column:1/-1;font-size:13.5px}
+  .aipage .pnote{font-size:13.5px;line-height:1.6}
+  .svc-grid.three{gap:14px}
+  .svc-grid.three .svc{padding:22px 20px}
+  .svc-grid.three .svc h3{font-size:25px;margin-bottom:14px}
+  .svc-grid.three .svc-pill{margin-bottom:12px}
+}
