@@ -832,3 +832,27 @@ a.cchip:hover{border-color:color-mix(in srgb,var(--a1) 50%,transparent);transfor
   .lcx-more{font:inherit;font-size:15px;font-weight:700;color:#fff;background:rgba(255,255,255,.06);border:1px solid var(--line);border-radius:11px;padding:12px 22px;width:100%;cursor:pointer}
   .lcx-cta .btn{display:block}
 }
+
+/* ===== AI 강의제작 · 제작 형식(구성 예시) v34 ===== */
+.aitype-sec{padding:30px 0 55px}
+.aitype-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.aitype{background:var(--panel);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,border-color .2s}
+.aitype:hover{transform:translateY(-4px);border-color:color-mix(in srgb,var(--a1) 45%,transparent)}
+.aitype-img{aspect-ratio:16/9;background:#000}
+.aitype-img img{display:block;width:100%;height:100%;object-fit:cover}
+.aitype-body{padding:20px 22px 22px;display:flex;flex-direction:column;flex:1}
+.aitype h3{font-size:20px;font-weight:800;letter-spacing:-.4px;margin-bottom:8px}
+.aitype p{color:var(--muted);font-size:15px;line-height:1.6;margin:0 0 14px}
+.aitype ul{list-style:none;margin:0 0 18px;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.aitype li{font-size:13px;font-weight:700;color:#cbd5e1;background:rgba(255,255,255,.05);border:1px solid var(--line);padding:5px 11px;border-radius:999px}
+.aitype-link{margin-top:auto;font-weight:800;font-size:15px;color:color-mix(in srgb,var(--a1) 75%,#fff);text-decoration:none}
+.aitype-link:hover{text-decoration:underline}
+@media(max-width:1000px){.aitype-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:860px){
+  .aitype-sec{padding:14px 0 34px}
+  .aitype-grid{grid-template-columns:1fr;gap:14px}
+  .aitype-body{padding:15px 16px 17px}
+  .aitype h3{font-size:18px}
+  .aitype p{font-size:14px;margin-bottom:11px}
+  .aitype ul{margin-bottom:13px}
+}
