@@ -912,7 +912,7 @@ a.cchip:hover{border-color:color-mix(in srgb,var(--a1) 50%,transparent);transfor
 .platx-tx{display:flex;flex-direction:column;gap:3px;min-width:0}
 .platx-tx b{font-size:17px;font-weight:700;letter-spacing:-.3px}
 .platx-tx i{font-style:normal;font-size:11.5px;font-weight:700;letter-spacing:1.6px;color:var(--muted)}
-.lvfeat-sec,.lvuse-sec{padding:55px 0}
+.lvfeat-sec{padding:55px 0}
 .lvfeat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .lvfeat{background:var(--panel);border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:transform .25s,border-color .25s}
 .lvfeat:hover{transform:translateY(-4px);border-color:color-mix(in srgb,var(--a1) 45%,transparent)}
@@ -924,15 +924,7 @@ a.cchip:hover{border-color:color-mix(in srgb,var(--a1) 50%,transparent);transfor
 .lvfeat-body{padding:6px 20px 22px}
 .lvfeat h3{font-size:19px;font-weight:800;letter-spacing:-.4px;margin-bottom:7px}
 .lvfeat p{margin:0;color:var(--muted);font-size:15px;line-height:1.6}
-.lvuse-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.lvuse{position:relative;border-radius:18px;overflow:hidden;border:1px solid var(--line);aspect-ratio:4/5;transition:transform .25s,border-color .25s}
-.lvuse:hover{transform:translateY(-4px);border-color:color-mix(in srgb,var(--a1) 45%,transparent)}
-.lvuse img{width:100%;height:100%;object-fit:cover;display:block}
-.lvuse::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(8,9,13,.94))}
-.lvuse-tx{position:absolute;left:0;right:0;bottom:0;z-index:1;padding:18px 18px 20px}
-.lvuse h3{font-size:19px;font-weight:800;letter-spacing:-.4px;margin-bottom:6px}
-.lvuse p{margin:0;font-size:14px;line-height:1.55;color:#d0d4dc}
-@media(max-width:1000px){.lvfeat-grid{grid-template-columns:1fr 1fr}.lvuse-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:1000px){.lvfeat-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:860px){
   .lvhero-bg{background:linear-gradient(180deg,rgba(10,11,16,.82) 0%,rgba(10,11,16,.72) 45%,var(--bg) 100%),url(img/photos/lvx-hero.jpg?v=1) 52% center/cover no-repeat}
   .lvhero-sub{font-size:15.5px;margin:0 auto 20px}
@@ -941,15 +933,11 @@ a.cchip:hover{border-color:color-mix(in srgb,var(--a1) 50%,transparent);transfor
   .platx{padding:13px 12px;gap:10px;border-radius:13px}
   .platx-ic{width:36px;height:36px;border-radius:10px}.platx-ic svg{width:19px;height:19px}
   .platx-tx b{font-size:14px}.platx-tx i{display:none}
-  .lvfeat-sec,.lvuse-sec{padding:34px 0}
+  .lvfeat-sec{padding:34px 0}
   .lvfeat-grid{gap:10px}
   .lvfeat-body{padding:4px 13px 15px}
   .lvfeat h3{font-size:15.5px;margin-bottom:5px}
   .lvfeat p{font-size:13.5px;line-height:1.5}
   .lvfeat-no{left:13px;bottom:7px;font-size:11.5px}
-  .lvuse-grid{gap:10px}
-  .lvuse-tx{padding:12px 12px 14px}
-  .lvuse h3{font-size:16px}
-  .lvuse p{font-size:13px;line-height:1.45}
 }
 .lvhero-cap{position:absolute;left:18px;bottom:10px;z-index:1;font-size:11.5px;color:rgba(255,255,255,.5);letter-spacing:.3px}
