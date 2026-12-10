@@ -940,7 +940,7 @@ a.cchip:hover{border-color:color-mix(in srgb,var(--a1) 50%,transparent);transfor
   .platx-grid{grid-template-columns:1fr 1fr;gap:9px}
   .platx{padding:13px 12px;gap:10px;border-radius:13px}
   .platx-ic{width:36px;height:36px;border-radius:10px}.platx-ic svg{width:19px;height:19px}
-  .platx-tx b{font-size:14px}.platx-tx i{font-size:9.5px;letter-spacing:1px}
+  .platx-tx b{font-size:14px}.platx-tx i{display:none}
   .lvfeat-sec,.lvuse-sec{padding:34px 0}
   .lvfeat-grid{gap:10px}
   .lvfeat-body{padding:4px 13px 15px}
