@@ -941,3 +941,19 @@ a.cchip:hover{border-color:color-mix(in srgb,var(--a1) 50%,transparent);transfor
   .lvfeat-no{left:13px;bottom:7px;font-size:11.5px}
 }
 .lvhero-cap{position:absolute;left:18px;bottom:10px;z-index:1;font-size:11.5px;color:rgba(255,255,255,.5);letter-spacing:.3px}
+
+/* ===== 히어로 배경 이미지 (공통) v38 ===== */
+.bghero{position:relative;overflow:hidden}
+.bghero .wrap{position:relative}
+.bghero-bg{position:absolute;inset:0;background-position:center;background-size:cover;background-repeat:no-repeat}
+.bghero.bg-g .bghero-bg{background-image:linear-gradient(90deg,rgba(10,11,16,.9) 0%,rgba(10,11,16,.62) 36%,rgba(10,11,16,.18) 62%,rgba(10,11,16,.5) 100%),linear-gradient(180deg,rgba(10,11,16,.35) 0%,rgba(10,11,16,0) 30%,rgba(10,11,16,0) 60%,var(--bg) 100%),var(--hbg)}
+.bghero.bg-c .bghero-bg{background-image:radial-gradient(ellipse 60% 75% at 50% 48%,rgba(10,11,16,.82) 0%,rgba(10,11,16,.55) 55%,rgba(10,11,16,.15) 100%),linear-gradient(180deg,rgba(10,11,16,.35) 0%,rgba(10,11,16,0) 30%,rgba(10,11,16,0) 62%,var(--bg) 100%),var(--hbg)}
+.bghero.bg-c{padding-top:96px;padding-bottom:92px}
+.bghero p{color:#d5d9e2}
+.bghero .hero-photo{box-shadow:0 30px 70px rgba(0,0,0,.55)}
+@media(max-width:860px){
+  .bghero.bg-g .bghero-bg,.bghero.bg-c .bghero-bg{background-image:linear-gradient(180deg,rgba(10,11,16,.78) 0%,rgba(10,11,16,.68) 50%,var(--bg) 100%),var(--hbg)}
+  .bghero.bg-g .bghero-bg{background-position:70% center}
+  .bghero.bg-c{padding-top:44px;padding-bottom:40px}
+  .aipage .hero.bghero{padding-top:30px;padding-bottom:30px}
+}
