@@ -856,3 +856,17 @@ a.cchip:hover{border-color:color-mix(in srgb,var(--a1) 50%,transparent);transfor
   .aitype p{font-size:14px;margin-bottom:11px}
   .aitype ul{margin-bottom:13px}
 }
+
+/* ===== AI 강의제작 · 대표 영상 v35 ===== */
+.aiv-feature{max-width:980px;margin:0 auto 28px;border-color:color-mix(in srgb,var(--a1) 45%,transparent);box-shadow:0 0 70px color-mix(in srgb,var(--a1) 16%,transparent),0 26px 60px rgba(0,0,0,.45)}
+.aipage .aiv-feature .aiv-meta{align-items:center;text-align:center;padding:22px 26px 26px}
+.aiv-feature .aiv-title{font-size:25px}
+.aiv-feature .aiv-desc{font-size:16px}
+.aiv-feature .aiv-info{justify-content:center}
+.aipage .aiv-feature:hover{transform:none}
+@media(max-width:860px){
+  .aiv-feature{margin-bottom:18px}
+  .aipage .aiv-feature .aiv-meta{padding:15px 16px 17px}
+  .aiv-feature .aiv-title{font-size:18.5px}
+  .aiv-feature .aiv-desc{font-size:14px}
+}
