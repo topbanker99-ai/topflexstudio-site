@@ -814,6 +814,7 @@ a.cchip:hover{border-color:color-mix(in srgb,var(--a1) 50%,transparent);transfor
 .lcx-t{font-size:15px;font-weight:700;letter-spacing:-.3px;line-height:1.4}
 .lcx-note{text-align:center;color:var(--muted);font-size:14px;margin-top:14px;line-height:1.6}
 .lcx-cta{text-align:center;margin-top:22px}
+.lcx-morewrap{display:none}
 @media(max-width:1100px){.lcx-grid{column-count:4}}
 @media(max-width:860px){
   .lcx-sec{padding:6px 0 40px}
@@ -826,4 +827,8 @@ a.cchip:hover{border-color:color-mix(in srgb,var(--a1) 50%,transparent);transfor
   .lcx-card figcaption{padding:9px 10px 11px}
   .lcx-t{font-size:14px}
   .lcx-note{font-size:13.5px}
+  .lcx-grid.collapsed .lcx-card:nth-child(n+11){display:none}
+  .lcx-morewrap{display:block;text-align:center;margin-top:6px}
+  .lcx-more{font:inherit;font-size:15px;font-weight:700;color:#fff;background:rgba(255,255,255,.06);border:1px solid var(--line);border-radius:11px;padding:12px 22px;width:100%;cursor:pointer}
+  .lcx-cta .btn{display:block}
 }
