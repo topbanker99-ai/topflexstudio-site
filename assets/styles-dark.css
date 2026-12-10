@@ -870,3 +870,28 @@ a.cchip:hover{border-color:color-mix(in srgb,var(--a1) 50%,transparent);transfor
   .aiv-feature .aiv-title{font-size:18.5px}
   .aiv-feature .aiv-desc{font-size:14px}
 }
+
+/* ===== AI 강의제작 · 할인 안내 + FAQ v36 ===== */
+.aip-deal{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:10px 16px;max-width:860px;margin:0 auto 30px;padding:16px 24px;border-radius:16px;border:1px solid color-mix(in srgb,var(--a1) 45%,transparent);background:linear-gradient(120deg,color-mix(in srgb,var(--a1) 16%,transparent),color-mix(in srgb,var(--a2) 8%,transparent))}
+.aip-deal-b{font-size:13px;font-weight:800;letter-spacing:.5px;color:#06231f;background:linear-gradient(120deg,var(--a1),var(--a2));padding:5px 12px;border-radius:999px}
+.aip-deal-t{font-size:17.5px;font-weight:700;letter-spacing:-.3px}
+.aip-deal-t b{color:color-mix(in srgb,var(--a2) 85%,#fff);font-weight:800}
+.aip-deal a{font-size:15px;font-weight:800;color:color-mix(in srgb,var(--a1) 75%,#fff);text-decoration:none;white-space:nowrap}
+.aip-deal a:hover{text-decoration:underline}
+.faq-sec{padding:45px 0 30px}
+.faq-list{max-width:860px;margin:0 auto;display:flex;flex-direction:column;gap:10px}
+.faq{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq[open]{border-color:color-mix(in srgb,var(--a1) 40%,transparent)}
+.faq summary{list-style:none;cursor:pointer;padding:17px 52px 17px 22px;font-size:17px;font-weight:700;letter-spacing:-.3px;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);font-size:24px;font-weight:400;color:color-mix(in srgb,var(--a1) 75%,#fff)}
+.faq[open] summary::after{content:"–"}
+.faq p{margin:0;padding:0 22px 19px;color:var(--muted);font-size:15.5px;line-height:1.7}
+@media(max-width:860px){
+  .aip-deal{flex-direction:column;gap:8px;padding:15px 16px;margin-bottom:20px;text-align:center}
+  .aip-deal-t{font-size:16px}
+  .faq-sec{padding:30px 0 14px}
+  .faq summary{padding:14px 44px 14px 16px;font-size:15.5px;line-height:1.45}
+  .faq summary::after{right:15px}
+  .faq p{padding:0 16px 15px;font-size:14.5px;line-height:1.65}
+}
