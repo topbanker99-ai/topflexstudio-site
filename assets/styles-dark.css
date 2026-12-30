@@ -898,7 +898,7 @@ a.cchip:hover{border-color:color-mix(in srgb,var(--a1) 50%,transparent);transfor
 
 /* ===== 라이브 커머스 · 프리미엄 개편 v37 ===== */
 .lvhero{position:relative;overflow:hidden}
-.lvhero-bg{position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,11,16,.9) 0%,rgba(10,11,16,.6) 34%,rgba(10,11,16,.12) 58%,rgba(10,11,16,.5) 100%),linear-gradient(180deg,rgba(10,11,16,.35) 0%,rgba(10,11,16,0) 30%,rgba(10,11,16,0) 60%,var(--bg) 100%),url(img/photos/lvx-hero.jpg?v=1) center/cover no-repeat}
+.lvhero-bg{position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,11,16,.9) 0%,rgba(10,11,16,.6) 34%,rgba(10,11,16,.12) 58%,rgba(10,11,16,.5) 100%),linear-gradient(180deg,rgba(10,11,16,.35) 0%,rgba(10,11,16,0) 30%,rgba(10,11,16,0) 60%,var(--bg) 100%),url(img/photos/lvx-hero.jpg?v=2) center/cover no-repeat}
 .lvhero .wrap{position:relative}
 .lvhero-sub{color:#d5d9e2;font-size:18.5px;line-height:1.6;max-width:430px;margin:0 0 26px}
 .lvhero-btns{display:flex;gap:12px;flex-wrap:wrap}
@@ -926,7 +926,7 @@ a.cchip:hover{border-color:color-mix(in srgb,var(--a1) 50%,transparent);transfor
 .lvfeat p{margin:0;color:var(--muted);font-size:15px;line-height:1.6}
 @media(max-width:1000px){.lvfeat-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:860px){
-  .lvhero-bg{background:linear-gradient(180deg,rgba(10,11,16,.82) 0%,rgba(10,11,16,.72) 45%,var(--bg) 100%),url(img/photos/lvx-hero.jpg?v=1) 52% center/cover no-repeat}
+  .lvhero-bg{background:linear-gradient(180deg,rgba(10,11,16,.82) 0%,rgba(10,11,16,.72) 45%,var(--bg) 100%),url(img/photos/lvx-hero.jpg?v=2) 52% center/cover no-repeat}
   .lvhero-sub{font-size:15.5px;margin:0 auto 20px}
   .lvhero-btns{justify-content:center}
   .platx-grid{grid-template-columns:1fr 1fr;gap:9px}
