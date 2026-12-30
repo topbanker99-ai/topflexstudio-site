@@ -1188,3 +1188,31 @@ footer a:hover{color:#fff}
   .howrow .timeline{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr)}
   .howrow .tstep:nth-child(3n)::before{display:block}
 }
+
+/* 라이브 커머스 — 실제 방송 사례를 한 번에 보여 주는 구간 (v46) */
+.lcr-sub{color:var(--muted);font-size:17px;margin:-22px 0 28px;text-align:center;word-break:keep-all}
+.lcr-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:18px}
+.lcr-card{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.lcr-img{position:relative;aspect-ratio:3/5;background:#000}
+.lcr-img img{width:100%;height:100%;display:block;object-fit:cover;object-position:50% 40%}
+.lcr-tags{display:flex;gap:6px;flex-wrap:wrap}.lcr-live{font-size:13px;font-weight:800;color:#fff;background:#f43f5e;border-radius:99px;padding:4px 10px}
+.lcr-card figcaption{padding:14px 14px 16px;display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+.lcr-cat{font-size:13.5px;font-weight:700;color:var(--b1);border:1px solid color-mix(in srgb,var(--b1) 45%,transparent);background:color-mix(in srgb,var(--b1) 14%,transparent);border-radius:99px;padding:3px 11px}
+.lcr-t{font-size:16.5px;font-weight:700;line-height:1.4;word-break:keep-all}
+@media(max-width:1100px){.lcr-grid{grid-template-columns:repeat(6,1fr)}.lcr-card{grid-column:span 2}.lcr-card:nth-child(4){grid-column:2/span 2}}
+.lcr-dup{display:none}
+/* 모바일: 3장씩 보이며 오른쪽으로 계속 흘러가고 반복(카드 한 벌을 뒤에 복제해 이어 붙임) */
+@keyframes lcrflow{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+@media(max-width:640px){
+.lcr-sub{font-size:16px;margin:-14px 0 20px}
+.lcr-view{overflow:hidden;margin:0 -18px;--w:calc((100vw - 16px)/3)}
+.lcr-grid{display:flex;gap:0;width:max-content;animation:lcrflow 22s linear infinite;will-change:transform}
+.lcr-view:active .lcr-grid{animation-play-state:paused}
+.lcr-card{flex:0 0 var(--w);width:var(--w);margin:0;box-sizing:border-box;border:4px solid transparent;background:var(--panel);background-clip:padding-box;border-radius:16px}
+.lcr-dup{display:block}
+.lcr-card figcaption{padding:9px 8px 11px;gap:6px}
+.lcr-live{display:none}
+.lcr-cat{font-size:12.5px;padding:2px 8px}
+.lcr-t{font-size:14px}
+}
+@media(max-width:640px) and (prefers-reduced-motion:reduce){.lcr-view{overflow-x:auto}.lcr-grid{animation:none}.lcr-dup{display:none}}
