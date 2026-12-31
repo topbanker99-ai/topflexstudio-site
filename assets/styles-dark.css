@@ -1216,3 +1216,17 @@ footer a:hover{color:#fff}
 .lcr-t{font-size:14px}
 }
 @media(max-width:640px) and (prefers-reduced-motion:reduce){.lcr-view{overflow-x:auto}.lcr-grid{animation:none}.lcr-dup{display:none}}
+/* 언어 버튼(국기) — 헤더 오른쪽: PC 는 문의 버튼 위에 가로, 모바일은 오른쪽에 세로 */
+.lgr{display:flex;flex-direction:column;align-items:center;gap:7px}
+.lgx{display:flex}
+.lgx a{display:block;padding:6px}
+.lgx img{display:block;width:28px;height:28px;border-radius:50%;object-fit:cover;opacity:.78;box-shadow:0 0 0 1px rgba(255,255,255,.25);transition:opacity .2s}
+.lgx a:hover img,.lgx a.on img{opacity:1}
+.lgx a.on img{box-shadow:0 0 0 2px #0a0b10,0 0 0 4px #5b8cff}
+@media(max-width:860px){.lgr{flex-direction:row-reverse;gap:6px}.lgx{flex-direction:column;margin-right:-10px}.lgx a{padding:4px 10px}.lgx img{width:23px;height:23px}}
+/* 중국어판: 글꼴과 줄바꿈 */
+html:lang(zh) body{font-family:-apple-system,"PingFang SC","Microsoft YaHei","Noto Sans SC","Noto Sans CJK SC",sans-serif}
+html:lang(zh) *{word-break:normal}
+@media(min-width:861px){html:lang(en) .nav-in .ndrop{position:relative;top:2px}}
+html:lang(en) .prow>:last-child,html:lang(zh) .prow>:last-child,html:lang(en) .punit,html:lang(zh) .punit,html:lang(en) .ppv,html:lang(zh) .ppv{white-space:nowrap}
+@media(max-width:860px){html:lang(en) .ppv,html:lang(zh) .ppv{font-size:22px}}
