@@ -1216,14 +1216,26 @@ footer a:hover{color:#fff}
 .lcr-t{font-size:14px}
 }
 @media(max-width:640px) and (prefers-reduced-motion:reduce){.lcr-view{overflow-x:auto}.lcr-grid{animation:none}.lcr-dup{display:none}}
-/* 언어 버튼(국기) — 헤더 오른쪽: PC 는 문의 버튼 위에 가로, 모바일은 오른쪽에 세로 */
-.lgr{display:flex;flex-direction:column;align-items:center;gap:7px}
-.lgx{display:flex}
-.lgx a{display:block;padding:6px}
-.lgx img{display:block;width:28px;height:28px;border-radius:50%;object-fit:cover;opacity:.78;box-shadow:0 0 0 1px rgba(255,255,255,.25);transition:opacity .2s}
-.lgx a:hover img,.lgx a.on img{opacity:1}
-.lgx a.on img{box-shadow:0 0 0 2px #0a0b10,0 0 0 4px #5b8cff}
-@media(max-width:860px){.lgr{flex-direction:row-reverse;gap:6px}.lgx{flex-direction:column;margin-right:-10px}.lgx a{padding:4px 10px}.lgx img{width:23px;height:23px}}
+/* 언어 버튼 — 헤더 오른쪽 끝: 지금 언어 국기 하나, 누르면 세 언어가 펼쳐진다(문의 버튼은 그 왼쪽) */
+.lgr{display:flex;align-items:center;gap:12px}
+.lgr .btn-sm{white-space:nowrap}
+.lgx{position:relative}
+.lgb{display:block;list-style:none;cursor:pointer;border:1px solid rgba(255,255,255,.2);border-radius:999px;background:rgba(255,255,255,.07);color:#fff;font-weight:700;font-size:15px;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent;transition:background .15s,border-color .15s}
+.lgb::-webkit-details-marker{display:none}
+.lgb::marker{content:""}
+.lgi{display:flex;align-items:center;gap:8px;padding:8px 14px 8px 9px;white-space:nowrap}
+.lgb:hover,.lgx[open]>.lgb{background:rgba(255,255,255,.13);border-color:rgba(255,255,255,.36)}
+.lgx img{display:block;flex:none;width:24px;height:24px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 1px rgba(255,255,255,.2)}
+.lgv{flex:none;transition:transform .2s}
+.lgx[open] .lgv{transform:rotate(180deg)}
+.lgm{position:absolute;right:0;top:calc(100% + 8px);z-index:60;min-width:152px;padding:6px;background:#171a24;border:1px solid rgba(255,255,255,.16);border-radius:14px;box-shadow:0 16px 36px rgba(0,0,0,.55)}
+.lgm a{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:10px;color:#c9cedb;font-weight:700;font-size:15.5px;line-height:1.3;text-decoration:none;white-space:nowrap}
+.lgm a:hover{background:rgba(255,255,255,.07);color:#fff}
+.lgm a.on{background:rgba(91,140,255,.18);color:#fff}
+.lgb:focus-visible,.lgm a:focus-visible{outline:2px solid #5b8cff;outline-offset:2px}
+@media(max-width:860px){.lgr{gap:8px}.lgn{display:none}.lgi{gap:6px;padding:7px 10px 7px 8px}.lgm a{padding:12px 14px}}
+@media(max-width:350px){.hlogo{width:112px}.lgr{gap:6px}.lgr .btn-sm{padding:8px 11px;font-size:13.5px}.lgi{gap:5px;padding:6px 8px 6px 7px}}
+@media(max-width:300px){.hdr-top2{padding:8px 10px 4px}.hlogo{width:90px}.lgr .btn-sm{padding:8px 9px;font-size:13px}}
 /* 중국어판: 글꼴과 줄바꿈 */
 html:lang(zh) body{font-family:-apple-system,"PingFang SC","Microsoft YaHei","Noto Sans SC","Noto Sans CJK SC",sans-serif}
 html:lang(zh) *{word-break:normal}

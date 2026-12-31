@@ -29,14 +29,23 @@ def money(s,l):
     return s
 def url(p,l): return SITE+LANG[l][2]+('' if p=='index' else p+'.html')
 def alts(p): return ''.join(f'<link rel="alternate" hreflang="{LANG[l][0]}" href="{url(p,l)}">' for l in LANG)+f'<link rel="alternate" hreflang="x-default" href="{url(p,"ko")}">'
-def switch(p,l):
+LBL={'ko':'언어 선택','en':'Language','zh':'语言'}
+def switch(p,l,cta):
+    """문의 버튼 + 언어 버튼(지금 언어 국기 하나 — 누르면 세 언어가 펼쳐진다)"""
     up='' if l=='ko' else '../'
+    im=lambda f:f'<img src="{up}assets/img/flags/{f}.svg" alt="" width="24" height="24">'
     a=''
     for k,f,n in FLAG:
         h=p+'.html' if k==l else up+LANG[k][2]+p+'.html'
         c=' class="on" aria-current="true"' if k==l else ''
-        a+=f'<a{c} href="{h}" hreflang="{LANG[k][0]}" lang="{LANG[k][0]}" aria-label="{n}" title="{n}"><img src="{up}assets/img/flags/{f}.svg" alt="" width="28" height="28"></a>'
-    return f'<div class="lgx">{a}</div>'
+        a+=f'<a{c} href="{h}" hreflang="{LANG[k][0]}" lang="{LANG[k][0]}">{im(f)}{n}</a>'
+        if k==l: cf,cn=f,n
+    v='<svg class="lgv" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>'
+    return ('<!--lang--><div class="lgr">'+cta+f'<details class="lgx"><summary class="lgb" aria-label="{LBL[l]} – {cn}"><span class="lgi">{im(cf)}<span class="lgn">{cn}</span>{v}</span></summary><div class="lgm">{a}</div></details></div>'
+        '<script>(function(){var d=document.querySelector("details.lgx");if(!d)return;'
+        'document.addEventListener("click",function(e){if(!d.contains(e.target)){d.open=false}else if(e.target.closest("a.on")){e.preventDefault();d.open=false}},true);'
+        'document.addEventListener("keydown",function(e){if(e.key==="Escape"&&d.open){d.open=false;d.querySelector("summary").focus()}});'
+        'window.addEventListener("pageshow",function(){d.open=false})})();</script><!--/lang-->')
 def ld(o,l,key=''):
     if isinstance(o,dict): return {a:ld(b,l,a) for a,b in o.items()}
     if isinstance(o,list): return [ld(b,l,key) for b in o]
@@ -78,14 +87,14 @@ for p in P:
     s=re.sub(r'<link rel="alternate" hreflang="[^>]*>','',s)
     c=f'<link rel="canonical" href="{url(p,"ko")}">'; assert s.count(c)==1,p
     s=s.replace(c,c+alts(p))
-    s=re.sub(r'<div class="lgr"><div class="lgx">.*?</div>(<a href="contact\.html" class="btn-sm">[^<]*</a>)</div>',r'\1',s)
+    s=re.sub(r'<!--lang-->.*?(<a href="contact\.html" class="btn-sm">[^<]*</a>).*?<!--/lang-->',r'\1',s,flags=re.S)
     b='<a href="contact.html" class="btn-sm">스튜디오 문의</a>'; assert s.count(b)==1,p
-    ko=s.replace(b,f'<div class="lgr">{switch(p,"ko")}{b}</div>')
+    ko=s.replace(b,switch(p,'ko',b))
     open(f,'w',encoding='utf-8',newline='').write(ko)
     for l in('en','zh'):
         g=gen(s,p,l)
         m=re.search(r'<a href="contact\.html" class="btn-sm">[^<]*</a>',g)
-        g=g[:m.start()]+f'<div class="lgr">{switch(p,l)}{m[0]}</div>'+g[m.end():]
+        g=g[:m.start()]+switch(p,l,m[0])+g[m.end():]
         os.makedirs(R+l,exist_ok=True); open(R+l+'/'+p+'.html','w',encoding='utf-8',newline='').write(g)
 if miss:
     print('번역이 없는 문장',len(miss)); [print(' -',x) for x in sorted(miss)]; sys.exit(1)
